@@ -1,5 +1,7 @@
 **# Cybersecurity**
 
+Repositório de estudo de segurança ofensiva (Hack The Box, TryHackMe, Hacker101, CTFs) e de ferramentas próprias (`LKS_tools/`). Para trabalhar aqui com um agente de IA, comece por [AGENTS.md](AGENTS.md) e [ROADMAP.md](ROADMAP.md); as seções abaixo documentam apenas o setup de terminal (ZSH/WSL), que é independente disso.
+
 # Configuração Automatizada do ZSH, Oh My ZSH e Plugins no WSL
 
 Este repositório contém scripts para automatizar a instalação e configuração do Zsh, Oh My Zsh, fontes Powerline e plugins essenciais para uma experiência de terminal aprimorada no Windows Subsystem for Linux (WSL).
