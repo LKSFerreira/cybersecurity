@@ -10,9 +10,9 @@ Mapa do estudo: trilhas paralelas (HTB, THM, Hacker101, CTF, ferramentas), cada 
 ## Onde paramos
 
 > Atualizado em 2026-12-16: reposição do ambiente de agentes (`AGENTS.md`, `.agents/`, `.metadocs/`) a partir do template multiagente, adaptado ao estudo de segurança. O estado das trilhas abaixo foi reconstruído a partir dos arquivos existentes no repositório, não de memória; os itens marcados `[x]` têm evidência direta (arquivo de resumo/conclusão/quiz presente). **Confirme ou corrija na próxima sessão qual trilha está realmente ativa agora**, já que isso não está registrado em nenhum arquivo.
-- **Situação:** ambiente de agentes pronto para uso; conteúdo de estudo não foi alterado.
-- **Próximo passo exato:** o usuário escolhe por onde retomar (uma trilha abaixo) e isso deve ser registrado aqui na próxima sessão.
-- **Bloqueios:** nenhum.
+- **Situação:** ambiente de agentes pronto para uso; plano IP-0001 (LKS Academia, Milestone 7) aprovado em 2026-12-16 e em execução.
+- **Próximo passo exato:** executar as fases do IP-0001 na ordem do plano.
+- **Bloqueios:** a Fase 2 precisa de `LKS_academia/.env` criado pelo usuário.
 
 ## Milestone 1 - HTB Academy (módulos)
 
@@ -79,3 +79,15 @@ Mapa do estudo: trilhas paralelas (HTB, THM, Hacker101, CTF, ferramentas), cada 
 **Pronto quando:** definido caso a caso via `/plan` (`.agents/skills/plan/`), já que isso é esforço de ferramenta, não de trilha de estudo.
 
 - [ ] Nenhum esforço de ferramenta planejado no momento desta reorganização.
+
+## Milestone 7 - LKS Academia
+
+**Contexto:** extração do conteúdo gratuito do HTB Academy, tradução para pt-BR e app de estudo local em Next.js, em `LKS_academia/`. Plano: `.metadocs/implementation_plan/IP-0001_academia_htb_traduzida_ptbr.md`.
+
+**Pronto quando:** um módulo gratuito do HTB pode ser extraído, traduzido, verificado e estudado de ponta a ponta no app.
+
+- [ ] Fase 0: fundação (regra TypeScript, projeto Next.js, contrato de conteúdo)
+- [ ] Fase 1: app de estudo sobre módulo de exemplo
+- [ ] Fase 2: extrator (login, mapa, extração com trava de gratuidade)
+- [ ] Fase 3: tradução (guia, `/traduzir`, verificador de integridade)
+- [ ] Fase 4: sincronização de progresso com o HTB (condicionada aos termos de uso)

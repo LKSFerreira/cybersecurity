@@ -6,4 +6,4 @@ Regras completas: `.agents/rules/metadocs.md` e `.agents/skills/plan/SKILL.md`.
 
 | Plano | Status | Dificuldade |
 | --- | --- | --- |
-| *(nenhum aberto)* | | |
+| [IP-0001_academia_htb_traduzida_ptbr.md](IP-0001_academia_htb_traduzida_ptbr.md) | aprovado | dificil |
