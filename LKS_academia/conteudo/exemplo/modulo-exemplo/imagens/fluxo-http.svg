@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" font-family="monospace" font-size="16">
+  <rect width="640" height="200" fill="#0b1020"/>
+  <rect x="30" y="60" width="150" height="80" rx="6" fill="none" stroke="#00e5ff" stroke-width="2"/>
+  <text x="105" y="106" fill="#d7e3f4" text-anchor="middle">Cliente</text>
+  <rect x="460" y="60" width="150" height="80" rx="6" fill="none" stroke="#ff2bd6" stroke-width="2"/>
+  <text x="535" y="106" fill="#d7e3f4" text-anchor="middle">Servidor</text>
+  <line x1="180" y1="85" x2="455" y2="85" stroke="#00e5ff" stroke-width="2"/>
+  <polygon points="455,80 465,85 455,90" fill="#00e5ff"/>
+  <text x="320" y="75" fill="#00e5ff" text-anchor="middle">GET / HTTP/1.1</text>
+  <line x1="460" y1="120" x2="185" y2="120" stroke="#ff2bd6" stroke-width="2"/>
+  <polygon points="185,115 175,120 185,125" fill="#ff2bd6"/>
+  <text x="320" y="145" fill="#ff2bd6" text-anchor="middle">HTTP/1.1 200 OK</text>
+</svg>

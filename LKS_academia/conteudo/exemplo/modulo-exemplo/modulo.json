@@ -1,0 +1,45 @@
+{
+  "plataforma": "exemplo",
+  "id": "0",
+  "slug": "modulo-exemplo",
+  "titulo": "Módulo de Exemplo: primeiros passos com HTTP",
+  "url": "https://example.com/modulo-exemplo",
+  "gratuito": true,
+  "evidencia_gratuito": "Conteúdo fictício escrito para testar o app; não vem de nenhuma plataforma.",
+  "extraido_em": "2026-12-16",
+  "secoes": [
+    {
+      "ordem": 1,
+      "id": "1",
+      "slug": "introduction",
+      "titulo": "Introduction",
+      "url": "https://example.com/modulo-exemplo/secao/1",
+      "perguntas": [],
+      "tem_laboratorio": false,
+      "hash_original": "sha256:593fe11eb002a7ea61dcb5909c4a2c0561821b6df003e3c6a406e5c5c4305ab2"
+    },
+    {
+      "ordem": 2,
+      "id": "2",
+      "slug": "requests-with-curl",
+      "titulo": "Requests with cURL",
+      "url": "https://example.com/modulo-exemplo/secao/2",
+      "perguntas": ["Which cURL flag fetches only the response headers?"],
+      "tem_laboratorio": false,
+      "hash_original": "sha256:7afa58984c43189fe710032d37e1d73d0fbb2b5100e8bb7e94817f22a02cf48f"
+    },
+    {
+      "ordem": 3,
+      "id": "3",
+      "slug": "hands-on-lab",
+      "titulo": "Hands-on Lab",
+      "url": "https://example.com/modulo-exemplo/secao/3",
+      "perguntas": [
+        "What web server software does the target run?",
+        "What HTTP status code does the target return for the root path?"
+      ],
+      "tem_laboratorio": true,
+      "hash_original": "sha256:a799a51aa9c21f2fea2a9afb9afec92fd9ee85dea0f8aa434f334481c6a18046"
+    }
+  ]
+}

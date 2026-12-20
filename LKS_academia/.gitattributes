@@ -1,0 +1,7 @@
+conteudo/** text eol=lf
+conteudo/**/*.png binary
+conteudo/**/*.jpg binary
+conteudo/**/*.jpeg binary
+conteudo/**/*.gif binary
+conteudo/**/*.webp binary
+dados/** text eol=lf

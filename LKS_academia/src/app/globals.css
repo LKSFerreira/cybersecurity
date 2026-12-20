@@ -1,0 +1,235 @@
+@import "tailwindcss";
+
+/*
+ * Tema "terminal neon": quase preto com ciano e magenta como destaques.
+ * O brilho fica nos títulos, bordas e estados; o corpo do texto usa cor clara
+ * e sem brilho, porque é lido por muito tempo.
+ */
+@theme inline {
+  --color-fundo: #05070d;
+  --color-painel: #0b1020;
+  --color-painel-claro: #111933;
+  --color-borda: #1f2b4d;
+  --color-texto: #dbe5f5;
+  --color-texto-suave: #8d9bb8;
+  --color-ciano: #00e5ff;
+  --color-magenta: #ff2bd6;
+  --color-verde: #39ff88;
+  --color-ambar: #ffc947;
+  --font-titulo: var(--fonte-titulo);
+  --font-sans: var(--fonte-corpo);
+  --font-mono: var(--fonte-codigo);
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--color-fundo);
+  background-image:
+    linear-gradient(rgba(0, 229, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 229, 255, 0.035) 1px, transparent 1px),
+    radial-gradient(ellipse at top, rgba(255, 43, 214, 0.08), transparent 60%);
+  background-size: 32px 32px, 32px 32px, 100% 100%;
+  background-attachment: fixed;
+  color: var(--color-texto);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+/* Linhas de varredura sutis, sem bloquear cliques. */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.12) 0 1px, transparent 1px 3px);
+  z-index: 50;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-ciano);
+  outline-offset: 2px;
+}
+
+.brilho-ciano {
+  text-shadow: 0 0 6px rgba(0, 229, 255, 0.7), 0 0 18px rgba(0, 229, 255, 0.35);
+}
+
+.brilho-magenta {
+  text-shadow: 0 0 6px rgba(255, 43, 214, 0.7), 0 0 18px rgba(255, 43, 214, 0.35);
+}
+
+.moldura {
+  border: 1px solid var(--color-borda);
+  background: linear-gradient(180deg, rgba(17, 25, 51, 0.85), rgba(11, 16, 32, 0.85));
+  box-shadow: inset 0 0 0 1px rgba(0, 229, 255, 0.04), 0 0 24px rgba(0, 0, 0, 0.4);
+}
+
+.moldura:where(a):hover {
+  border-color: var(--color-ciano);
+  box-shadow: 0 0 0 1px rgba(0, 229, 255, 0.35), 0 0 22px rgba(0, 229, 255, 0.15);
+}
+
+/* Texto das seções renderizado a partir do Markdown. */
+.leitura {
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  max-width: 72ch;
+}
+
+.leitura > * + * {
+  margin-top: 1.1em;
+}
+
+.leitura h1,
+.leitura h2,
+.leitura h3,
+.leitura h4 {
+  font-family: var(--font-titulo), sans-serif;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #fff;
+  margin-top: 1.8em;
+}
+
+.leitura h1 {
+  font-size: 1.9rem;
+  color: var(--color-ciano);
+  text-shadow: 0 0 6px rgba(0, 229, 255, 0.5);
+  margin-top: 0;
+}
+
+.leitura h2 {
+  font-size: 1.45rem;
+  border-bottom: 1px solid var(--color-borda);
+  padding-bottom: 0.3em;
+}
+
+.leitura h3 {
+  font-size: 1.2rem;
+}
+
+.leitura a {
+  color: var(--color-ciano);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.leitura strong {
+  color: #fff;
+}
+
+.leitura em {
+  color: var(--color-texto-suave);
+}
+
+.leitura ul,
+.leitura ol {
+  padding-left: 1.4em;
+}
+
+.leitura ul {
+  list-style: square;
+}
+
+.leitura ol {
+  list-style: decimal;
+}
+
+.leitura li::marker {
+  color: var(--color-magenta);
+}
+
+.leitura li + li {
+  margin-top: 0.35em;
+}
+
+.leitura blockquote {
+  border-left: 3px solid var(--color-magenta);
+  padding: 0.4em 1em;
+  background: rgba(255, 43, 214, 0.06);
+  color: var(--color-texto-suave);
+}
+
+.leitura :not(pre) > code {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.88em;
+  padding: 0.12em 0.4em;
+  border-radius: 4px;
+  background: rgba(0, 229, 255, 0.08);
+  border: 1px solid rgba(0, 229, 255, 0.2);
+  color: #9ff6ff;
+}
+
+.leitura pre {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  overflow-x: auto;
+  padding: 1rem 1.1rem;
+}
+
+.leitura img {
+  max-width: 100%;
+  border: 1px solid var(--color-borda);
+  border-radius: 6px;
+}
+
+.leitura table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.leitura th,
+.leitura td {
+  border: 1px solid var(--color-borda);
+  padding: 0.5em 0.75em;
+  text-align: left;
+}
+
+.leitura th {
+  background: var(--color-painel-claro);
+  color: var(--color-ciano);
+  font-family: var(--font-titulo), sans-serif;
+}
+
+/* Destaque de sintaxe (classes geradas pelo rehype-highlight). */
+.hljs-comment,
+.hljs-quote {
+  color: #5f6f91;
+  font-style: italic;
+}
+
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-built_in,
+.hljs-literal {
+  color: var(--color-magenta);
+}
+
+.hljs-string,
+.hljs-attr,
+.hljs-template-tag {
+  color: var(--color-verde);
+}
+
+.hljs-number,
+.hljs-symbol,
+.hljs-variable,
+.hljs-params {
+  color: var(--color-ambar);
+}
+
+.hljs-title,
+.hljs-function,
+.hljs-section,
+.hljs-name {
+  color: var(--color-ciano);
+}
+
+.hljs-meta,
+.hljs-type {
+  color: #b48cff;
+}

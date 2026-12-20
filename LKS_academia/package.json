@@ -1,0 +1,43 @@
+{
+  "name": "lks_academia",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "htb:login": "tsx extrator/login.ts",
+    "htb:descobrir": "tsx extrator/descobrir.ts",
+    "conteudo:verificar": "tsx extrator/verificar-traducao.ts"
+  },
+  "dependencies": {
+    "next": "16.5.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "^10.1.0",
+    "rehype-highlight": "^7.0.2",
+    "remark-gfm": "^4.0.1",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/mdast": "^4.0.4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/turndown": "^5.0.6",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.2",
+    "playwright": "^1.66.0",
+    "remark-parse": "^11.0.0",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.16",
+    "turndown": "^7.2.5",
+    "turndown-plugin-gfm": "^1.0.2",
+    "typescript": "^5",
+    "unified": "^11.0.5",
+    "unist-util-visit": "^5.2.0"
+  }
+}
