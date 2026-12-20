@@ -38,6 +38,8 @@ Read and obey `/.agents/rules/language.md` before taking action. This file uses 
 6. `/.agents/rules/ensino.md`, always: it defines how to teach and where each kind of material is written
 7. `/.agents/rules/metadocs.md`, only when writing in `.metadocs/`
 8. `/.agents/rules/python.md`, only when the task touches `LKS_tools/` or a new Python script
+9. `/.agents/rules/typescript.md`, only when the task touches `LKS_academia/` or a new TypeScript file
+10. `/.agents/rules/traducao.md`, only when translating content in `LKS_academia/conteudo/` (`/traduzir`)
 
 There is no `banco.md` or `docker.md` in this setup: nothing in the repository today uses a database or Docker. If that changes (for example, a local vulnerable-target container), add the rule file and this line then, rather than reading a rule that does not apply.
 
@@ -45,6 +47,7 @@ There is no `banco.md` or `docker.md` in this setup: nothing in the repository t
 
 - `HTB/`, `THM/`, `Hacker101/`, `CTF.md`: write-ups and course notes, each with its own existing numbering convention (`.agents/rules/ensino.md`, rule 8). This is the real "apostila"; there is no separate generic notes folder.
 - `LKS_tools/`: Python CLI tools (a brute-force client, a local Flask test server, wordlists). Governed by `.agents/rules/python.md`.
+- `LKS_academia/`: local Next.js study app plus the HTB Academy extractor and translation verifier (`IP-0001`). Governed by `.agents/rules/typescript.md`. Real platform content under `LKS_academia/conteudo/` is gitignored and private: never commit it, never open `LKS_academia/.env` or `LKS_academia/.sessao/`.
 - `CyberChef_v10.19.0.zip`, `linux_zsh_setup.sh`, `windows_font_setup.ps1`: supporting material, not part of the teaching loop above.
 
 ## Version Control
