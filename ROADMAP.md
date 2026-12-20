@@ -10,9 +10,9 @@ Mapa do estudo: trilhas paralelas (HTB, THM, Hacker101, CTF, ferramentas), cada 
 ## Onde paramos
 
 > Atualizado em 2026-12-16: reposição do ambiente de agentes (`AGENTS.md`, `.agents/`, `.metadocs/`) a partir do template multiagente, adaptado ao estudo de segurança. O estado das trilhas abaixo foi reconstruído a partir dos arquivos existentes no repositório, não de memória; os itens marcados `[x]` têm evidência direta (arquivo de resumo/conclusão/quiz presente). **Confirme ou corrija na próxima sessão qual trilha está realmente ativa agora**, já que isso não está registrado em nenhum arquivo.
-- **Situação:** ambiente de agentes pronto para uso; plano IP-0001 (LKS Academia, Milestone 7) aprovado em 2026-12-16 e em execução.
-- **Próximo passo exato:** executar as fases do IP-0001 na ordem do plano.
-- **Bloqueios:** a Fase 2 precisa de `LKS_academia/.env` criado pelo usuário.
+- **Situação:** IP-0001 (LKS Academia, Milestone 7) em execução: app, tradução e base do extrator prontos e verificados em 2026-12-17.
+- **Próximo passo exato:** o usuário cria `LKS_academia/.env`, roda `npm run htb:login` e `npm run htb:descobrir`; o agente lê a descoberta e escreve `mapear` e `extrair`.
+- **Bloqueios:** `LKS_academia/.env` ainda não existe.
 
 ## Milestone 1 - HTB Academy (módulos)
 
@@ -86,8 +86,8 @@ Mapa do estudo: trilhas paralelas (HTB, THM, Hacker101, CTF, ferramentas), cada 
 
 **Pronto quando:** um módulo gratuito do HTB pode ser extraído, traduzido, verificado e estudado de ponta a ponta no app.
 
-- [ ] Fase 0: fundação (regra TypeScript, projeto Next.js, contrato de conteúdo)
-- [ ] Fase 1: app de estudo sobre módulo de exemplo
-- [ ] Fase 2: extrator (login, mapa, extração com trava de gratuidade)
-- [ ] Fase 3: tradução (guia, `/traduzir`, verificador de integridade)
-- [ ] Fase 4: sincronização de progresso com o HTB (condicionada aos termos de uso)
+- [x] Fase 0: fundação (regra TypeScript, projeto Next.js, contrato de conteúdo)
+- [x] Fase 1: app de estudo sobre módulo de exemplo
+- [ ] Fase 2: extrator; prontos: login semiautomático, descoberta, conversor HTML para Markdown e gravação; faltam: mapear e extrair, que dependem da descoberta no site real
+- [x] Fase 3: tradução (guia `.agents/rules/traducao.md`, `/traduzir`, verificador de integridade)
+- [ ] Fase 4: sincronização de progresso com o HTB (suspensa: a AUP 11.3 trata envio automatizado de conclusão como trapaça; o link direto para a seção substitui)

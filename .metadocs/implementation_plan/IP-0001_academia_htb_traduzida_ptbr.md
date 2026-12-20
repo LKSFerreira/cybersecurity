@@ -1,18 +1,23 @@
 ---
 titulo: LKS Academia, extração e tradução do HTB Academy com app de estudo em pt-BR
 tipo: plano
-status: aprovado
+status: em_execucao
 nivel_de_dificuldade: dificil
 criado_em: 2026-12-16
-atualizado_em: 2026-12-16
+atualizado_em: 2026-12-17
 implementado_em: null
 responsaveis: [Lucas Ferreira]
 relacionados: [ROADMAP.md, .agents/rules/ensino.md]
 pendencias:
   - Usuário cria LKS_academia/.env com HTB_EMAIL e HTB_SENHA antes da Fase 2 (o agente nunca lê esse arquivo).
+  - Usuário roda npm run htb:descobrir uma vez, para o extrator ser escrito sobre a estrutura real do site.
   - Usuário confirma o critério de "módulo gratuito" depois que a Fase 2 mostrar o que a plataforma informa.
-  - Usuário decide sobre a Fase 4 depois de ver o relatório dos termos de uso do HTB.
+  - Fase 4 (sincronização) suspensa: ver "Revisão de 2026-12-17".
 ---
+
+> **Revisão de 2026-12-17 (substitui as linhas correspondentes da tabela de decisões abaixo).**
+> A Política de Uso Aceitável do HTB (AUP, em vigor desde 01/04/2026) foi lida na íntegra. Ela proíbe acesso e extração automatizados, inclusive por agente de IA (seção 6.1 e Regra 8), a reprodução do material de treinamento fora da plataforma sem autorização (8.5, que vale também para módulos gratuitos) e o envio automatizado de conclusão ou progresso (11.3 b e d). Penalidade possível: de advertência a banimento permanente (16.4).
+> Decisão do usuário, ciente desse risco: manter a extração automatizada, só para uso pessoal, com o conteúdo do HTB **fora do git** (`LKS_academia/conteudo/htb/` ignorado, nunca enviado ao GitHub). Salvaguardas mantidas: nunca contornar captcha, 2FA ou limites de requisição; uma requisição por vez, com pausa; só módulos gratuitos que a conta já abre. A Fase 4 (marcar conclusão no HTB por automação) fica suspensa: o link direto para a seção substitui o botão.
 
 # IP-0001: LKS Academia
 
